@@ -1,5 +1,6 @@
 ﻿namespace COMPConsoleGUI
 {
+     //kk-if this is the product class I think we just need an IModule IF then the subclasses are concrete and they implement compute accordingly (sum, sub, exp, etc..)
     // Root interface for all modules
     public interface IModule
     {
