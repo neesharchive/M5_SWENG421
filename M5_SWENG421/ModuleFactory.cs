@@ -5,6 +5,10 @@ using System.Reflection;
 
 namespace COMPConsoleGUI
 {
+    //kk - I think we need this to be an abstract or IF to allow sublclasses to create?
+    //that follows the factory method I think we are intending with this project?
+
+    //And then the factory method should also contain the method compute that creates and used the product object (whatever module needed)
     public static class ModuleFactory
     {
         private static readonly Dictionary<string, Func<IModule>> registry =
